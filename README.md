@@ -40,6 +40,12 @@ I've been building websites since 2016, and in 2026 I founded **Benitez.info**, 
 
 ### 🤝 Let's work together
 
-Need a website or an online store? I work remotely with clients anywhere, in Spanish or English. You can reach me through [benitez.info](https://benitez.info), and you'll also find me on Upwork, Workana, Freelancer.com and Fiverr.
+Need a website or an online store? I work remotely with clients anywhere, in Spanish or English. You can reach me through [benitez.info](https://benitez.info) or [LinkedIn](https://www.linkedin.com/in/hola-luis-alejandro-benitez/), and you'll also find me on Upwork, Workana, Freelancer.com and Fiverr.
+
+<p>
+  <a href="https://www.linkedin.com/in/hola-luis-alejandro-benitez/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/benitez.info/"><img src="https://img.shields.io/badge/Instagram-benitez.info-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://benitez.info"><img src="https://img.shields.io/badge/Website-benitez.info-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+</p>
 
 <p align="center"><i>Thanks for stopping by!</i></p>
